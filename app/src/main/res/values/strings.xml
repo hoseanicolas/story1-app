@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Story App</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up_here">Sign Up Here</string>
+    <string name="sign_in_here">Sign In Here</string>
+
+    <string name="stories">Stories</string>
+    <string name="add_story">Add Story</string>
+    <string name="logout">Logout</string>
+    <string name="detail_story">Story Detail</string>
+
+    <string name="description">Description</string>
+    <string name="upload">Upload</string>
+    <string name="choose_photo">Choose Photo</string>
+    <string name="from_gallery">From Gallery</string>
+    <string name="from_camera">From Camera</string>
+
+    <string name="error_empty_email">Email cannot be empty</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_empty_password">Password cannot be empty</string>
+    <string name="error_password_too_short">Password must be at least 8 characters</string>
+    <string name="error_empty_name">Name cannot be empty</string>
+    <string name="error_empty_description">Description cannot be empty</string>
+
+    <string name="loading">Loading…</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    <string name="upload_success">Story uploaded successfully</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="error_login_failed">Login failed</string>
+    <string name="error_register_failed">Registration failed</string>
+    <string name="error_upload_failed">Upload failed</string>
+    <string name="error_fetch_stories">Failed to load stories</string>
+    <string name="error_network">Network error occurred</string>
+
+    <string name="no_stories">No stories available</string>
+    <string name="retry">Retry</string>
+
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="storage_permission_required">Storage permission is required</string>
+    <string name="permission_denied">Permission denied</string>
+
+    <string name="image_too_large">Image size must be less than 1MB</string>
+</resources>
