@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.sample.storyapp"
+    namespace = "com.sample.storyapp1"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.sample.storyapp"
+        applicationId = "com.sample.storyapp1"
         minSdk = 29
         targetSdk = 36
         versionCode = 1

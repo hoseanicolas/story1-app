@@ -36,7 +36,7 @@
             app:boxStrokeColor="@color/primary"
             app:layout_constraintTop_toBottomOf="@id/tv_title">
 
-            <com.sample.storyapp.ui.customview.EmailEditText
+            <storyapp1.ui.customview.EmailEditText
                 android:id="@+id/ed_login_email"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -56,7 +56,7 @@
             app:passwordToggleEnabled="true"
             app:layout_constraintTop_toBottomOf="@id/til_email">
 
-            <com.sample.storyapp.ui.customview.PasswordEditText
+            <storyapp1.ui.customview.PasswordEditText
                 android:id="@+id/ed_login_password"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
